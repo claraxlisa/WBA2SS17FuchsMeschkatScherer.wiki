@@ -1,6 +1,6 @@
 Welcome to the WBA2SS17FuchsMeschkatScherer wiki!
 
-# Gruppenmitglieder
+### Gruppenmitglieder
 
 * Fabian Fuchs
 * Clara Meschkat
