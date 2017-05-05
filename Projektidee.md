@@ -8,3 +8,5 @@ Dirk mistet währenddessen sein Zimmer aus und findet einige Bücher aus seinem 
 Dirk kann nun seine alten Fachbücher über NameXY bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter Kontakt aufnehmen.
 
 
+## SRP (single responsibility principle)
+
