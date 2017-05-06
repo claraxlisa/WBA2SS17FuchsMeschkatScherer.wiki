@@ -5,8 +5,12 @@ Dirk mistet währenddessen sein Zimmer aus und findet einige Bücher aus seinem 
 
 ## Lösungsansatz
 
-Dirk kann nun seine alten Fachbücher über NameXY bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter Kontakt aufnehmen.
+Dirk kann nun seine alten Fachbücher über NameXY bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter Kontakt 
 
+## Dienstnutzer
 
-## SRP (single responsibility principle)
+Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen zu der Buchsuche aängezeigt werden. Studenten können ebenso Einträge verfassen und auf Einträge von Anderen zugreifen.
 
+## Dienstanbieter
+
+Beiträge werden in einer Datenbank gespeichert.
