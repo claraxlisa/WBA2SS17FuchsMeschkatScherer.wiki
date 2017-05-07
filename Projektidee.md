@@ -14,3 +14,4 @@ Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern
 ## Dienstanbieter
 
 Beiträge werden in einer Datenbank gespeichert.
+Der Dienstanbieter verwaltet die Informationen über Nutzer
