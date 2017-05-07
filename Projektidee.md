@@ -9,7 +9,7 @@ Dirk kann nun seine alten Fachbücher über NameXY bei seiner Hochschule einstel
 
 ## Dienstnutzer
 
-Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen zu der Buchsuche aängezeigt werden. Studenten können ebenso Einträge verfassen und auf Einträge von Anderen zugreifen.
+Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen zu der Buchsuche angezeigt werden. Studenten können ebenso Einträge verfassen und auf Einträge von Anderen zugreifen.
 
 ## Dienstanbieter
 
