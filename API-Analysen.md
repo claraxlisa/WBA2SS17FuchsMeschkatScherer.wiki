@@ -36,4 +36,4 @@ Response:
 ### Was sind wesentliche Elemente des Vertrages: z.B. Kosten, Datenschutz, Nutzungsrechte
 Die OMDb API ist unter der [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) lizensiert. Der Web Service ist kostenlos und darf in jeglicher Form geteilt oder verändert werden, solange der Service nicht für kommerzielle Zwecke eingesetzt wird. Außerdem muss unter der CC 4.0 Lizenz Autor und Web Service namentlich erwähnt werden, die Lizenz muss verlinkt werden und es muss angegeben werden, ob Veränderungen vorgenommen wurden.
 
-
+## Analyse des Web Service "[Google Books](https://books.google.de)"
