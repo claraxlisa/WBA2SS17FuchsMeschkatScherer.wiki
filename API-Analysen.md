@@ -63,8 +63,8 @@ Favoriten, Gekauft, zu Lesen, grade Lesend, Bewertet, zuletzt angesehen, meine e
 
 Operation | Beschreibung | Rest HTTP mapping
 --------- | ------------ | ------------------
-list        | listet eine Teilmenge von Ressourcen innerhalb einer Sammlung | **GET** on a collection URI.
-insert      | Fügt eine neue Ressource in eine Sammlung ein (Erstellen einer neuen Ressource)| **POST** on a collection URI, where you pass in data for a new resource.
-get         | Rückgabewert Json/XML
-update
-delete
+**list**        | listet eine Teilmenge von Ressourcen innerhalb einer Sammlung | **GET** on a collection URI.
+**insert**      | Fügt eine neue Ressource in eine Sammlung ein (Erstellen einer neuen Ressource)| **POST** on a collection URI, where you pass in data for a new resource.
+**get**         | Ruft eine bestimmte Ressource ab | **GET** on resource URI
+**update**      | Aktualisiert eine bestimmte Ressource | **PUT** on resource URI, where you pass in data for the updated resource.
+**delete**      | Löscht eine bestimmte Ressource | **DELETE** on resource URI, where you pass in data for the resource to be deleted.
