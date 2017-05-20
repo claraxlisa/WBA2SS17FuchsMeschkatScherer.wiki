@@ -68,3 +68,12 @@ Operation | Beschreibung | Rest HTTP mapping
 **get**         | Ruft eine bestimmte Ressource ab | **GET** on resource URI
 **update**      | Aktualisiert eine bestimmte Ressource | **PUT** on resource URI, where you pass in data for the updated resource.
 **delete**      | Löscht eine bestimmte Ressource | **DELETE** on resource URI, where you pass in data for the resource to be deleted.
+
+### Calling styles
+
+Es gibt folgende Möglichkeiten die API einzubinden:
+
+- REST direkt verwenden
+- Verwenden von REST aus JavaScript (kein serverseitiger Code erforderlich)
+
+### Beispiel :
