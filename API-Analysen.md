@@ -37,3 +37,15 @@ Response:
 Die OMDb API ist unter der [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) lizensiert. Der Web Service ist kostenlos und darf in jeglicher Form geteilt oder verändert werden, solange der Service nicht für kommerzielle Zwecke eingesetzt wird. Außerdem muss unter der CC 4.0 Lizenz Autor und Web Service namentlich erwähnt werden, die Lizenz muss verlinkt werden und es muss angegeben werden, ob Veränderungen vorgenommen wurden.
 
 ## Analyse des Web Service "[Google Books](https://books.google.de)"
+### Google Books API
+
+###Ziel: 
+Digitalisierte Bücher suchen, organisieren und an personalisierte Bibliotheken anpassen. Ist gedacht für Entwickler die eine Anwendung schreiben willen die mit Google Books API interagieren soll. 
+
+### Google Books Konzept: 
+Google Books wurde auf der Basis von vier einfachen Konzepten entwickelt.
+
+- **Volume** : ein Volume repräsentiert die Daten die Google Books von einem Buch oder einem Magazin besitzt. Es ist die Hauptressource im Books API, alle anderen Ressourcen beinhalten oder annotieren ein Volume.
+- **Bookshelf** : ein bookshelf ist eine Sammlung von Volumes. Google Books bietet für jeden Benutzer eine Reihe von vordefinierten Bookshelfs, von denen einige vollständig vom Benutzer verwaltet werden, andere automatisch auf Grundlage der Benutzeraktivität ausgefüllt werden und wieder andere gemischt sind. Benutzer können andere Bookshelfs erstellen, ändern oder löschen, die immer mit Volumes manuell gefüllt werden. Bookshelfs können vom Benutzer privat oder öffentlich gemacht werden.
+- **Review** : eine Review eines Volumes eine Kombination aus einer Sternbewertung und / oder einem Text. Ein Benutzer kann eine Review pro Volume einreichen. Reviews sind auch von externen Quellen erhältlich und werden entsprechend zugeschrieben.
+- **Reading Position** : eine Reading Position zeigt die letzte Leseposition in einem Volume für einen Benutzer an. Ein Benutzer kann nur eine Leseposition pro Volume haben. Wenn der Benutzer das Volume noch nicht geöffnet hat, dann gibt es noch keine Leseposition. Die Leseposition kann detaillierte Positionsinformationen bis zur Auflösung eines Wortes speichern. Diese Information ist für den Benutzer immer privat.
