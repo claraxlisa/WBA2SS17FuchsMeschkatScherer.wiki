@@ -1,8 +1,8 @@
 **REST** Spezifikation 
 
-Ressource | Methode | Semantik | content-type(req) | content-type(res) |
-----------|---------|----------|-------------------|-------------------|
-          |         |          |                   |                   | 
-          |         |          |                   |                   | 
-          |         |          |                   |                   |
-          |         |          |                   |                   |
+Ressource | Methode | Semantik | content-type(req) | content-type(res) 
+----------|---------|----------|-------------------|-------------------
+   a      |         |          |                   |                   
+   b      |         |          |                   |                    
+   c      |         |          |                   |                   
+    d     |         |          |                   |                   
