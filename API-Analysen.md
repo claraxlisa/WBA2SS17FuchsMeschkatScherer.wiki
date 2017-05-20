@@ -39,7 +39,7 @@ Die OMDb API ist unter der [CC BY-NC 4.0](https://creativecommons.org/licenses/b
 ## Analyse des Web Service "[Google Books](https://books.google.de)"
 ### Google Books API
 
-###Ziel: 
+**Ziel** : 
 Digitalisierte Bücher suchen, organisieren und an personalisierte Bibliotheken anpassen. Ist gedacht für Entwickler die eine Anwendung schreiben willen die mit Google Books API interagieren soll. 
 
 ### Google Books Konzept: 
@@ -49,3 +49,22 @@ Google Books wurde auf der Basis von vier einfachen Konzepten entwickelt.
 - **Bookshelf** : ein bookshelf ist eine Sammlung von Volumes. Google Books bietet für jeden Benutzer eine Reihe von vordefinierten Bookshelfs, von denen einige vollständig vom Benutzer verwaltet werden, andere automatisch auf Grundlage der Benutzeraktivität ausgefüllt werden und wieder andere gemischt sind. Benutzer können andere Bookshelfs erstellen, ändern oder löschen, die immer mit Volumes manuell gefüllt werden. Bookshelfs können vom Benutzer privat oder öffentlich gemacht werden.
 - **Review** : eine Review eines Volumes eine Kombination aus einer Sternbewertung und / oder einem Text. Ein Benutzer kann eine Review pro Volume einreichen. Reviews sind auch von externen Quellen erhältlich und werden entsprechend zugeschrieben.
 - **Reading Position** : eine Reading Position zeigt die letzte Leseposition in einem Volume für einen Benutzer an. Ein Benutzer kann nur eine Leseposition pro Volume haben. Wenn der Benutzer das Volume noch nicht geöffnet hat, dann gibt es noch keine Leseposition. Die Leseposition kann detaillierte Positionsinformationen bis zur Auflösung eines Wortes speichern. Diese Information ist für den Benutzer immer privat.
+
+### Books API Data Model
+Eine Ressource ist eine individuelle Datenentität mit einer eindeutigen Kennung. Die Books API arbeitet auf zwei Arten von Ressourcen, basierend auf den oben beschriebenen Konzepten:
+
+- **Volume-Ressource**: Stellt ein Volume dar.
+- **Bookshelf-Ressource**: Stellt ein einziges Bookshelf für einen bestimmten Benutzer dar.
+
+Google stellt für jeden Benutzer eine Reihe von vordefinierten Bookshelfs zur Verfügung:
+Favoriten, Gekauft, zu Lesen, grade Lesend, Bewertet, zuletzt angesehen, meine eBooks, Bücher für Sie.
+
+### Books API Operations
+
+Operation | Beschreibung | Rest HTTP mapping
+--------- | ------------ | ------------------
+list        | listet eine Teilmenge von Ressourcen innerhalb einer Sammlung | **GET** on a collection URI.
+insert      | Fügt eine neue Ressource in eine Sammlung ein (Erstellen einer neuen Ressource)| **POST** on a collection URI, where you pass in data for a new resource.
+get         | Rückgabewert Json/XML
+update
+delete
