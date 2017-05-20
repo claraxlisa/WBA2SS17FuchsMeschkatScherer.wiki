@@ -75,5 +75,3 @@ Es gibt folgende Möglichkeiten die API einzubinden:
 
 - REST direkt verwenden
 - Verwenden von REST aus JavaScript (kein serverseitiger Code erforderlich)
-
-### Beispiel :
