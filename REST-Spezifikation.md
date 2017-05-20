@@ -5,4 +5,4 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
    a      |         |          |                   |                   
    b      |         |          |                   |                    
    c      |         |          |                   |                   
-    d     |         |          |                   |                   
+   d     |         |          |                   |                   
