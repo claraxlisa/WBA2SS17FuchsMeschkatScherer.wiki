@@ -92,11 +92,7 @@ Alle wichtigen Infos zum Artikel holen wir uns also durch direkte Anfragen von d
 Leider kann man nicht einfach die ASIN an Amazon senden und hoffen alle relevanten Infos zum Artikel zu erhalten. Amazon hat ein extrem umfangreiches Sortiment und nicht alle Angaben sind für alle Produkte nötig.Um den Datenverkehr in Grenzen zu halten, lassen sich spezielle „Response Groups“ abfragen, die mehr oder weniger unterschiedliche Ergebnisse liefern.
 Bei den verschiedenen Response Groups gibt es auch noch Untergruppen. Diese Untergruppen sind fest in der jeweiligen Response Group verankert und werden immer automatisch mitgeliefert. Dazu gehören zum Beispiel die Artikelbilder. Man muss also für die Artikelbilder keine weiteren Request an die API senden.
 
-```7
-38
-39
-40
-41
+```
 <?php
 include ("../inc/config.php"); //Datenbankverbindung herstellen
  
@@ -137,5 +133,43 @@ if ($response === FALSE) {
 }
  
  
-};```
+};
+```
 
+Dieser Code speichert die drei Angaben für Amazon in Konstanten. Dort müssen natürlich die von Amazon erhaltenen Schlüssel und die Tracking-ID eingetragen werden.
+Danach wird die aws_signed_request.php inkludiert, die mit diesen Angaben gleich den Aufruf bei der Amazon-API vollbringt.
+Aus unserer Datenbanktabelle Artikel lesen wir mit „SELECT * from Artikel“ alle Zeilen aus, die durch die darauf folgende While-Schleife nun Zeile für Zeile abgearbeitet wird.
+
+### Struckturbaum
+
+War die Anfrage an die Amazon-API von Erfolg gekrönt, befindet sich die Antwort im Array $pxml. Um diese nun aus dem Array heraus nutzen zu können, muss man sich die Position erstmal heraus suchen. Da die Antwort im Prinzip aus einer XML-Datei besteht, kann man sich natürlich da durch wühlen.
+Alternativ lassen sich die Positionen aber auch in der Amazon-Dokumentation rausfinden. Dazu muss in der Liste der möglichen Response Groups die verwendete (hier Large) ausgewählt und dann das betreffende Element angeklickt werden. Am unteren Rand der Seite befindet sich ein XML-Beispielcode, der den Aufbau und damit quasi die Pfade zum auserwählten Element darstellt.
+
+Das obige Beispiel wird ab $titel mit folgenden Anweisungen ergänzt:
+
+```
+$titel = $pxml->Items->Item->ItemAttributes->Title;
+$preis = $pxml->Items->Item->OfferSummary->LowestNewPrice->FormattedPrice;
+$smallimage = $pxml->Items->Item->SmallImage->URL;
+$mediumimage = $pxml->Items->Item->MediumImage->URL;
+$largeimage = $pxml->Items->Item->LargeImage->URL;
+$link = $pxml ->Items->Item->DetailPageURL;
+$feature1 = $pxml ->Items->Item->ItemAttributes->Feature[0];
+$feature2 = $feature . $pxml ->Items->Item->ItemAttributes->Feature[1];
+$feature3 = $feature . $pxml ->Items->Item->ItemAttributes->Feature[2];
+$feature4 = $feature . $pxml ->Items->Item->ItemAttributes->Feature[3];
+```
+
+### Datenbank
+
+Ist die Datenbanktabelle einsatzbereit, müssen die noch leeren Felder jetzt mit den Daten aus der Amazon API gefüllt werden.
+Die while-Schleife sorgt dafür, dass auch wirklich jede ASIN aus der Datenbank an Amazon gesendet wird und die passenden Daten geliefert werden.
+Dummerweise läuft die Schleife bisher jetzt nur durch, speichert aber die gelieferten Daten noch nicht in der Datenbank ab. Um das zu bewerkstelligen, wird der Update-Befehl von MySQL verwendet, denn der Datensatz besteht ja schon und soll nicht erneut angelegt werden.
+Vor der schließenden, geschweiften Klammer der while-Schleife wird nun das Update des Datensatzes in der Datenbanktabelle durchgeführt.
+
+```
+$insert = "update artikel set name = '$titel', preis = '$preis', link = '$link', feature1 = '$feature1', feature2 = '$feature2', feature3 = '$feature3', feature4 = '$feature4', smallimage = '$smallimage', mediumimage = '$mediumimage', largeimage = '$largeimage' where asin = '$asin'";
+mysqli_query($db,$insert);
+```
+
+Mit den so erstellten Daten lassen sich die Produkte von Amazon in neuem Gewand auf der eigenen Webseite darstellen.
