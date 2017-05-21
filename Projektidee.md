@@ -5,7 +5,7 @@ Dirk mistet währenddessen sein Zimmer aus und findet einige Bücher aus seinem 
 
 ## Lösungsansatz
 
-Dirk kann nun seine alten Fachbücher über die Applikation bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter Kontakt 
+Dirk kann nun seine alten Fachbücher über die Applikation bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter Kontakt aufnehmen.
 
 ## Dienstnutzer
 
@@ -15,7 +15,7 @@ Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern
 
 Beiträge werden in einer Datenbank gespeichert.   
 
-Der Dienstanbieter verwaltet die Informationen über Nutzer
+Der Dienstanbieter verwaltet die Informationen über Nutzer.
 
 ## Anforderungen
 
