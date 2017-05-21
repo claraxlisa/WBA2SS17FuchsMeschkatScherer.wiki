@@ -12,6 +12,7 @@ Der Dienstgeber....
  - stellt die Plattform
  - erstellt Benutzer
  - erstellt Buchseite
+ - löscht Buchseiten (wenn das Buch verkauft ist)
 
 Der Dienstnehmer....
  - bezieht Daten von Dienstgeber
