@@ -11,4 +11,6 @@ Google Books liefert uns alle notwendigen Informationen zu dem Buch. Wir bekomme
 
 Google Books stellt auch Ausschnitte aus den Büchern zur Verfügung, dadurch kann sich der Nutzer kurz in das Buch einlesen und beurteilen ob Ihm das Angebotene weiterhilft und er dieses Kaufen möchte.
 
+Durch die Verwendung der Google Books API ist es für die Nutzer einfacher ein Buch einzustellen. Der Nutzer benötigt nur die ISBAN des Buches. Möchte der Nutzer ein Buch einstellen wird er nach der ISBAN und dem Verkaufspries gefragt. Nach Eingabe dieser Daten wird automatisch ein neues Angebot mit allen Informationen zu dem Buch erstell.
+  
  
