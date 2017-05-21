@@ -13,9 +13,11 @@ Der Dienstgeber....
  - erstellt Benutzer
  - erstellt Buchseite
  - löscht Buchseiten (wenn das Buch verkauft ist)
+ - erstellt eine Liste mit allen Angebotenen Büchern einer Kategorie 
 
 Der Dienstnutzer....
  - bezieht Daten von Dienstgeber
  - benutzt Google Books API
  - sucht Bücher
+ - stellt Leseproben zur Verfügung
  
