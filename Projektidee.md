@@ -17,3 +17,14 @@ Beiträge werden in einer Datenbank gespeichert.
 
 Der Dienstanbieter verwaltet die Informationen über Nutzer
 
+## Anforderungen
+
+- der User muss Artikel anlegen können
+- der User muss seine Artikel verwalten können
+- der User muss bestimmte Artikel aufrufen können
+- der User muss seine Suchergebnisse filtern können
+- der User muss Artikel mit einer Volltext-Suche finden können
+- der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
+- der User muss seine Kontaktdaten für Interessenten hinterlegen können
+
+
