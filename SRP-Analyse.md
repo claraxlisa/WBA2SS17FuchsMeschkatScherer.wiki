@@ -8,7 +8,7 @@ Der Dienstnutzer übernimmt die direkte Kommunikation mit dem Client. Er ist ver
 
 ### SRP Analyse
 
-Der Dienstgeber....
+Der Dienstnutzer....
  - stellt die Plattform
  - erstellt Benutzer
  - erstellt Buchseite
