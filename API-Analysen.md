@@ -77,5 +77,9 @@ Es gibt folgende Möglichkeiten die API einzubinden:
 - Verwenden von REST aus JavaScript (kein serverseitiger Code erforderlich)
 
 
-# Amazon API
+
+
+
+
+## Amazon API
 
