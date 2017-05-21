@@ -8,13 +8,13 @@ Der Dienstnutzer übernimmt die direkte Kommunikation mit dem Client. Er ist ver
 
 ### SRP Analyse
 
-Der Dienstnutzer....
+Der Dienstgeber....
  - stellt die Plattform
  - erstellt Benutzer
  - erstellt Buchseite
  - löscht Buchseiten (wenn das Buch verkauft ist)
 
-Der Dienstnehmer....
+Der Dienstnutzer....
  - bezieht Daten von Dienstgeber
  - benutzt Google Books API
  - sucht Bücher
