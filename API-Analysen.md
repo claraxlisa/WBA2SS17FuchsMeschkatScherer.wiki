@@ -83,3 +83,4 @@ Es gibt folgende Möglichkeiten die API einzubinden:
 
 ## Amazon API
 
+
