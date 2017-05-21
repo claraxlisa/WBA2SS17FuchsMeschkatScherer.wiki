@@ -1,4 +1,4 @@
-### Verwendung der Google Books API zur Realisierung des Projekts
+# Verwendung der Google Books API zur Realisierung des Projekts
 
 ## Was ist Google Books
 
