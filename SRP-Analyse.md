@@ -16,3 +16,6 @@ Der Dienstgeber....
 
 Der Dienstnehmer....
  - bezieht Daten von Dienstgeber
+ - benutzt Google Books API
+ - sucht Bücher
+ 
