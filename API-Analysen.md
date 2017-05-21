@@ -83,4 +83,59 @@ Es gibt folgende Möglichkeiten die API einzubinden:
 
 ## Amazon API
 
+Die Amazon API bietet viele Möglichkeiten. Von der Anzeige kompletter Suchergebnisse zu einem Keyword auf der eigenen Webseite, bis hin zu funktionierenden Warenkörben. Die API erlaubt den Zugriff auf (fast) alle Angaben, die Amazon zu einem Artikel anbietet.
+
+### Vorgehensweise
+
+Alle wichtigen Infos zum Artikel holen wir uns also durch direkte Anfragen von der Amazon API. Um aber diese Informationen finden zu können, benötigt man die ASIN des Artikels. Die ASIN ist ein Code, den Amazon für jeden im Sortiment erhältlichen Artikel vergibt. Ähnlich wie eine ISBN oder EAN-Nummer.
+
+Leider kann man nicht einfach die ASIN an Amazon senden und hoffen alle relevanten Infos zum Artikel zu erhalten. Amazon hat ein extrem umfangreiches Sortiment und nicht alle Angaben sind für alle Produkte nötig.Um den Datenverkehr in Grenzen zu halten, lassen sich spezielle „Response Groups“ abfragen, die mehr oder weniger unterschiedliche Ergebnisse liefern.
+Bei den verschiedenen Response Groups gibt es auch noch Untergruppen. Diese Untergruppen sind fest in der jeweiligen Response Group verankert und werden immer automatisch mitgeliefert. Dazu gehören zum Beispiel die Artikelbilder. Man muss also für die Artikelbilder keine weiteren Request an die API senden.
+
+```7
+38
+39
+40
+41
+<?php
+include ("../inc/config.php"); //Datenbankverbindung herstellen
+ 
+//Amazon-Keys und Affiliate-ID
+define('AWS_API_KEY', 'DEIN_API_KEY');
+define('AWS_API_SECRET_KEY', 'DEIN_SECRET_API_KEY');
+define('AWS_ASSOCIATE_TAG', 'deine-amazon-id-21');
+ 
+include('aws_signed_request.php'); //Datei inkludieren
+ 
+$sql = "select * from artikel"; //SQL-Abfrage beginnen
+$result = mysqli_query($db,$sql);
+ 
+while ($zeile = mysqli_fetch_array($result))
+{
+$asin = $zeile[asin];
+ 
+// generate signed URL
+$request = aws_signed_request('de', array(
+        'Operation' => 'ItemLookup',
+        'ItemId' => $asin,
+        'ResponseGroup' => 'Large'), AWS_API_KEY, AWS_API_SECRET_KEY, AWS_ASSOCIATE_TAG);
+ 
+// do request (you could also use curl etc.)
+$response = @file_get_contents($request);
+ 
+if ($response === FALSE) {
+    echo "Request failed.\n";
+} else {
+    // parse XML
+    $pxml = simplexml_load_string($response);
+    if ($pxml === FALSE) {
+        echo "Response could not be parsed.\n";
+    } else {
+ 
+            $titel = $pxml->Items->Item->ItemAttributes->Title;
+			}
+}
+ 
+ 
+};```
 
