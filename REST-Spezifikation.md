@@ -6,14 +6,14 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 /user/*|POST|Anlegen eines neuen Benutzers|application/json| application/json                   
 /user/{id}|GET|Zurückgeben von Information über Benutzer|application/json|application/json              
 /user/{id}|PUT|Aktualisiere Benutzer|application/json|application/json
-/user/{id}/article|GET|Listet alle Artikel auf|application/json|application/json  
-/user/{id}/article|POST|Anlegen eines neuen Artikels|application/json|application/json
-/user/{id}/article/{id}|GET|Bestimmten Artikel abrufen|application/json|application/json
-/user/{id}/article/{id}|PUT|Artikel aktualisieren|application/json|application/json             
-/user/{id}/article/{id}|DELETE| Löschen einen bestimmten Artikel|application/json|application/json
-/user/Wishlist/article|POST|Artikel auf Wishlist setzen|application/json|application/json
-/user/Wishlist/article|GET|Wishlist Abrufen|application/json|application/json
-/user/Wishlist/article/{id}|DELETE| Bestimmten Artikel von der Wishlist nehmen|application/json|application/json
+/user/{id}/book|GET|Listet alle Bücher auf|application/json|application/json  
+/user/{id}/book|POST|Anlegen eines neuen Buches|application/json|application/json
+/user/{id}/book/{id}|GET|Bestimmten Buches abrufen|application/json|application/json
+/user/{id}/book/{id}|PUT|Buch aktualisieren|application/json|application/json             
+/user/{id}/book/{id}|DELETE| Löschen einen bestimmtes Buch|application/json|application/json
+/user/Wishlist/book|POST|Buch auf Wishlist setzen|application/json|application/json
+/user/Wishlist/book|GET|Wishlist Abrufen|application/json|application/json
+/user/Wishlist/book/{id}|DELETE| Bestimmtes Buch von der Wishlist nehmen|application/json|application/json
 /category|GET|Kategorien Abrufen |application/json|application/json               
 
 
