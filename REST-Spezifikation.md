@@ -6,6 +6,7 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 /user/*|POST|Anlegen eines neuen Benutzers|application/json| application/json                   
 /user/{id}|GET|Zurückgeben von Information über Benutzer|application/json|application/json              
 /user/{id}|PUT|Aktualisiere Benutzer|application/json|application/json
+/user/{id}|DELETE|Löscht einen  bestimmten Benutzer|application/json|application/json
 /user/{id}/book|GET|Listet alle Bücher auf|application/json|application/json  
 /user/{id}/book|POST|Anlegen eines neuen Buches|application/json|application/json
 /user/{id}/book/{id}|GET|Bestimmten Buches abrufen|application/json|application/json
