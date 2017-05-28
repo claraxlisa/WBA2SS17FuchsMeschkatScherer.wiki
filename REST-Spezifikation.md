@@ -37,4 +37,8 @@ Code | Nachricht | Bedutung
 | 423 | locked | Die angeforderte Ressource ist zurzeit gesperrt
 | 429 | to many requests | Der Client hat zu viele Anfragen in einem bestimmten Zeitraum gesendet
 | 500 | internal Server error | Dies ist ein „Sammel-Statuscode“ für unerwartete Serverfehler
+| 502 | bad Gateway | Der Server konnte seine Funktion als Gateway oder Proxy nicht erfüllen, weil er seinerseits eine ungültige Antwort erhalten hat
+| 503 | Service unavalible | Der Server steht temporär nicht zur Verfügung, zum Beispiel wegen Überlastung oder Wartungsarbeiten
+| 504 | Gateway Time-out | Der Server konnte seine Funktion als Gateway oder Proxy nicht erfüllen, weil er innerhalb einer festgelegten Zeitspanne keine Antwort von seinerseits benutzten Servern oder Diensten erhalten hat
+
 
