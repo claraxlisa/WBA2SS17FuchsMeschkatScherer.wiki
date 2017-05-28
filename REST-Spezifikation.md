@@ -9,6 +9,7 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 
 
 ## HTTP Status Codes 
+
 Dies Codes könnten von uns Verwendet werden
 
 Code | Nachricht | Bedutung
@@ -18,9 +19,14 @@ Code | Nachricht | Bedutung
 |205| reset Content | Die Anfrage wurde erfolgreich durchgeführt; der Client soll das Dokument neu aufbauen und Formulareingaben zurücksetzen
 |207 | multi-Status | Die Antwort enthält ein XML-Dokument, das mehrere Statuscodes zu unabhängig voneinander durchgeführten Operationen enthält
 | 304 | not modified | Der Inhalt der angeforderten Ressource hat sich seit der letzten Abfrage des Clients nicht verändert und wird deshalb nicht übertragen
-| 305 | use Proxy | 
-Die angeforderte Ressource ist nur über einen Proxy erreichbar
-| 400 | bad request | 
-Die angeforderte Ressource ist nur über einen Proxy erreichbar
+| 305 | use Proxy | Die angeforderte Ressource ist nur über einen Proxy erreichbar
+| 400 | bad request | Die angeforderte Ressource ist nur über einen Proxy erreichbar
 | 401 | unautorized | Die Anfrage kann nicht ohne gültige Authentifizierung durchgeführt werden
-| 
+| 403 | forbidden | Die Anfrage wurde mangels Berechtigung des Clients nicht durchgeführt
+| 404 | not found | Die angeforderte Ressource wurde nicht gefunden
+| 416 | Requested range not satisfiable | Der angeforderte Teil einer Ressource war ungültig oder steht auf dem Server nicht zur Verfügung
+| 423 | locked | Die angeforderte Ressource ist zurzeit gesperrt
+| 429 | to many requests | Der Client hat zu viele Anfragen in einem bestimmten Zeitraum gesendet
+| 500 | internal Server error | Dies ist ein „Sammel-Statuscode“ für unerwartete Serverfehler
+
+
