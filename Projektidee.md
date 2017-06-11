@@ -29,5 +29,5 @@ Der Dienstanbieter verwaltet die Informationen über Nutzer.
 
 ## Topic Modellierung
 
-
+![Topic Modellierung](https://raw.githubusercontent.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/ed3c7203ea0119627c29d42567b7f1df117c5042/Aufgaben/Topic/wba2%20(4).png)
 
