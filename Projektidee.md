@@ -27,4 +27,7 @@ Der Dienstanbieter verwaltet die Informationen über Nutzer.
 - der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
 - der User muss seine Kontaktdaten für Interessenten hinterlegen können
 
+## Topic Modellierung
+
+
 
