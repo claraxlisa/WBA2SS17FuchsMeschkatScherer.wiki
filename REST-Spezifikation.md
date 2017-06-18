@@ -2,8 +2,10 @@
 
 Ressource | Methode | Semantik | content-type(req) | content-type(res) 
 ----------|---------|----------|-------------------|-------------------
-/user/*|GET |Listet alle Benutzer|text/plain|application/json
-/user/*|POST|Anlegen eines neuen Benutzers|application/json| application/json                   
+/user/*|GET |Listet alle Benutzer auf|text/plain|application/json
+/user/*|POST|Anlegen eines neuen Benutzers|application/json| application/json
+/book/*|GET |Listet alle Bücher auf|text/plain|application/json
+/book/*|POST|Anlegen eines neuen Buchs|application/json| application/json                     
 /user/{id}|GET|Zurückgeben von Information über Benutzer|application/json|application/json              
 /user/{id}|PUT|Aktualisiere Benutzer|application/json|application/json
 /user/{id}|DELETE|Löscht einen  bestimmten Benutzer|application/json|application/json
@@ -41,5 +43,4 @@ Code | Nachricht | Bedutung
 | 502 | bad Gateway | Der Server konnte seine Funktion als Gateway oder Proxy nicht erfüllen, weil er seinerseits eine ungültige Antwort erhalten hat
 | 503 | Service unavalible | Der Server steht temporär nicht zur Verfügung, zum Beispiel wegen Überlastung oder Wartungsarbeiten
 | 504 | Gateway Time-out | Der Server konnte seine Funktion als Gateway oder Proxy nicht erfüllen, weil er innerhalb einer festgelegten Zeitspanne keine Antwort von seinerseits benutzten Servern oder Diensten erhalten hat
-
 
