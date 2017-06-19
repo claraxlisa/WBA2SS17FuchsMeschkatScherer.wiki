@@ -2,10 +2,10 @@
 
 Ressource | Methode | Semantik | content-type(req) | content-type(res) 
 ----------|---------|----------|-------------------|-------------------
-/user/*|GET |Listet alle Benutzer auf|text/plain|application/json
-/user/*|POST|Anlegen eines neuen Benutzers|application/json| application/json
-/book/*|GET |Listet alle Bücher auf|text/plain|application/json
-/book/*|POST|Anlegen eines neuen Buchs|application/json| application/json                     
+/user|GET |Listet alle Benutzer auf|text/plain|application/json
+/user|POST|Anlegen eines neuen Benutzers|application/json| application/json
+/book|GET |Listet alle Bücher auf|text/plain|application/json
+/book|POST|Anlegen eines neuen Buchs|application/json| application/json                     
 /user/{id}|GET|Zurückgeben von Information über Benutzer|application/json|application/json              
 /user/{id}|PUT|Aktualisiere Benutzer|application/json|application/json
 /user/{id}|DELETE|Löscht einen  bestimmten Benutzer|application/json|application/json
