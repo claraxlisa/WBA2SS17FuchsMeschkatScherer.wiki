@@ -15,7 +15,7 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 /user/{id}/book/{id}|PUT|Buch aktualisieren|application/json|application/json             
 /user/{id}/book/{id}|DELETE| Löschen einen bestimmtes Buch|application/json|application/json
 /user/Wishlist/book|POST|Buch auf Wishlist setzen|application/json|application/json
-/user/Wishlist/book|GET|Wishlist Abrufen|application/json|application/json
+/user/Wishlist/|GET|Wishlist Abrufen|application/json|application/json
 /user/Wishlist/book/{id}|DELETE| Bestimmtes Buch von der Wishlist nehmen|application/json|application/json
 /category|GET|Kategorien Abrufen |application/json|application/json               
 
