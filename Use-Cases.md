@@ -9,4 +9,4 @@ Der User kann ein Buch suchen. Zur Suche kann er den Titel oder die ISBN Nummer 
 Der User kann eine Wishlist anlegen/bearbeiten/löschen
 
 ## Use-Case 4
-Eine Person kann sich registrier
+Eine Person kann sich registrieren.
