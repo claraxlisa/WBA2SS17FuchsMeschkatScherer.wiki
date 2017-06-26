@@ -1,8 +1,12 @@
 ## Use-Case 1
-Der User kann ein Buch einstellen.
+Der User kann ein Buch auf der Plattform einstellen. Dazu muss er mindestens den Buchtitel angeben, weitere Buchinformationen werden von der Google Books API bereitgestellt. Optional kann noch eine Artikelbeschreibung, der Zustand, und/oder der gewünschten Preis angegeben werden.
+
 
 ## Use-Case 2
-Der User kann ein Buch suchen.
+Der User kann ein Buch suchen. Zur Suche kann er den Titel oder die ISBN Nummer des gesuchten Buches verwenden. Desweiteren kann nach Kategorien gefiltert werden.
 
 ## Use-Case 3
 Der User kann eine Wishlist anlegen/bearbeiten/löschen
+
+## Use-Case 4
+Eine Person kann sich registrier
