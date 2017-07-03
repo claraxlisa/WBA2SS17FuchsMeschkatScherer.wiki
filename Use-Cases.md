@@ -50,13 +50,14 @@ Trigger | Der User möchte ein bestimmtes Angebot für einen späteren Moment sp
 
 ### Beschreibung: Hinzufügen 
 1. Der User navigiert zu einer Artikelseite 
-2. Der User klickt auf das "Herz-Symbol" um den Artikel zu seiner Wishlist hinzuzufügen 
+2. Der User nutzt auf das "Herz-Symbol" um den Artikel zu seiner Wishlist hinzuzufügen 
 
 ### Beschreibung: Entfernen
-3. Der User füllt das erforderlichen Felder aus und bestätigt seine Eingabe 
-4. Der User schränkt seine Suche mit Hilfe von Filterfunktionen ein
-5. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
-6. Der User klickt auf das gesuchte Angebot
+1. Der User navigiert zu seinem Profil
+2. Der User nutzt das Wishlist-Icon um auf die die Wishlist-Seite weitergeleitet zu werden
+3. Der User wählt das Angebot, dass er von seiner Wishlist entfernen möchte
+4. Der user nutzt die Funktion "von der Wishlist entfernen" um den Artikel von der Wishlist zu entfernen
+ 
 
 ## Use-Case 4
 Eine Person kann sich registrieren.
