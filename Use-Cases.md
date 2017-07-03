@@ -2,7 +2,7 @@
 Der User kann ein Buch auf der Plattform einstellen. Dazu muss er mindestens den Buchtitel angeben, weitere Buchinformationen werden von der Google Books API bereitgestellt. Optional kann noch eine Artikelbeschreibung, der Zustand, und/oder der gewünschten Preis angegeben werden.
 
 
- | Beschreibung
+Case | Erläuterung 
 ----------|---------
 Precondition| Der User muss sich Registriert haben
 Success End Condition| Der User hat erfolgreich ein Buch auf der Plattform eingestellt
