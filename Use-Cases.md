@@ -14,12 +14,28 @@ Trigger | Der User hat ungenutzte Bücher Zuhause
 ### Beschreibung  
 1. Der User wählt die Funktion "neuen Artikel einstellen" 
 2. Die Seite zur Erstellung eines Artikels öffnet sich  
-3. Der User füllt das die erforderlichen Felder aus und bestätigt seine Eingabe 
+3. Der User füllt die erforderlichen Felder aus und bestätigt seine Eingabe 
 4. Der Artikel wird mit der Datenbank der Google Books API abgeglichen und die restlichen Informationen wie Cover, Zusammenfassung etc. werden ergänzt 
 5. System speichert den Artikel
 
-## Use-Case 2
+## Use-Case 2: Buchsuche
 Der User kann ein Buch suchen. Zur Suche kann er den Titel oder die ISBN Nummer des gesuchten Buches verwenden. Desweiteren kann nach Kategorien gefiltert werden.
+
+Case | Erläuterung 
+----------|---------
+Precondition| Der User muss sich Registriert haben
+Success End Condition| Der User hat erfolgreich ein Buch gefunden
+Failed End Condition | Der User konnte das Buch nicht finden
+Primary Actors | User 
+Trigger | Der User braucht ein bestimmtes Buch
+
+### Beschreibung  
+1. Der User wählt die Funktion "Büchersuche" 
+2. Die Seite zur Büchersuche mit Such-Eingabefeld öffnet sich  
+3. Der User füllt das erforderlichen Felder aus und bestätigt seine Eingabe 
+3a. Der User schränkt seine Suche mit Hilfe von Filterfunktionen ein
+4. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
+5. Der User klickt auf das gesuchte Angebot
 
 ## Use-Case 3
 Der User kann eine Wishlist anlegen/bearbeiten/löschen
