@@ -70,7 +70,7 @@ Failed End Condition | Der User konnte sich nicht erfolgreich registrieren
 Primary Actors | User , Datenbank 
 Trigger | Der User braucht ein bestimmtes Buch und möchte sich auf der Plattform umsehen
 
-### Beschreibung: Hinzufügen 
+### Beschreibung
 1. Der User nutzt die Registrationsfunktion
 2. Der User füllt das Registrationsformular aus 
 3. Der User bestätigt seine Eingabe
