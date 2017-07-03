@@ -11,7 +11,7 @@ Primary Actors | User
 Trigger | Der User hat ungenutzte Bücher Zuhause
 
 
-#Beschreibung  
+# Beschreibung  
 1. Der User wählt die Funktion "neuen Artikel einstellen" 
 2. Die Seite zur Erstellung eines Artikels öffnet sich  
 3. Der User füllt das die erforderlichen Felder aus und bestätigt seine Eingabe 
