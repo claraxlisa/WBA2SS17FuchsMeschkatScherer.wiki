@@ -1,4 +1,4 @@
-## Use-Case 1: **Buch einstellen**
+# Use-Case 1: **Buch einstellen**
 Der User kann ein Buch auf der Plattform einstellen. Dazu muss er mindestens den Buchtitel angeben, weitere Buchinformationen werden von der Google Books API bereitgestellt. Optional kann noch eine Artikelbeschreibung, der Zustand, und/oder der gewünschten Preis angegeben werden.
 
 
@@ -18,7 +18,7 @@ Trigger | Der User hat ungenutzte Bücher Zuhause
 4. Der Artikel wird mit der Datenbank der Google Books API abgeglichen und die restlichen Informationen wie Cover, Zusammenfassung etc. werden ergänzt 
 5. System speichert den Artikel
 
-## Use-Case 2: Buchsuche
+# Use-Case 2: Buchsuche
 Der User kann ein Buch suchen. Zur Suche kann er den Titel oder die ISBN Nummer des gesuchten Buches verwenden. Desweiteren kann nach Kategorien gefiltert werden.
 
 Case | Erläuterung 
@@ -37,7 +37,7 @@ Trigger | Der User braucht ein bestimmtes Buch
 5. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
 6. Der User klickt auf das gesuchte Angebot
 
-## Use-Case 3: Wishlist
+# Use-Case 3: Wishlist
 Der User kann eine Wishlist anlegen und dort favorisierte Angebote von Büchern speichern, oder auch wieder entfernen.
 
 Case | Erläuterung 
@@ -59,5 +59,5 @@ Trigger | Der User möchte ein bestimmtes Angebot für einen späteren Moment sp
 4. Der user nutzt die Funktion "von der Wishlist entfernen" um den Artikel von der Wishlist zu entfernen
  
 
-## Use-Case 4
+# Use-Case 4: Registrieren
 Eine Person kann sich registrieren.
