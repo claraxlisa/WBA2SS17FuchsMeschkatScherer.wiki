@@ -11,7 +11,7 @@ Primary Actors | User
 Trigger | Der User hat ungenutzte Bücher Zuhause
 
 
-### Beschreibung  
+**Beschreiung**  
 1. Der User wählt die Funktion "neuen Artikel einstellen" 
 2. Die Seite zur Erstellung eines Artikels öffnet sich  
 3. Der User füllt die erforderlichen Felder aus und bestätigt seine Eingabe 
@@ -29,7 +29,7 @@ Failed End Condition | Der User konnte das Buch nicht finden
 Primary Actors | User 
 Trigger | Der User braucht ein bestimmtes Buch
 
-### Beschreibung  
+**Beschreibung**  
 1. Der User wählt die Funktion "Büchersuche" 
 2. Die Seite zur Büchersuche mit Such-Eingabefeld öffnet sich  
 3. Der User füllt das erforderlichen Felder aus und bestätigt seine Eingabe 
@@ -48,11 +48,11 @@ Failed End Condition | Der User konnte das Buch nicht zu seiner Wishlist hizufü
 Primary Actors | User 
 Trigger | Der User möchte ein bestimmtes Angebot für einen späteren Moment speichern
 
-### Beschreibung: Hinzufügen 
+**Beschreibung: Hinzufügen** 
 1. Der User navigiert zu einer Artikelseite 
 2. Der User nutzt auf das "Herz-Symbol" um den Artikel zu seiner Wishlist hinzuzufügen 
 
-### Beschreibung: Entfernen
+**Beschreibung: Entfernen**
 1. Der User navigiert zu seinem Profil
 2. Der User nutzt das Wishlist-Icon um auf die die Wishlist-Seite weitergeleitet zu werden
 3. Der User wählt das Angebot, dass er von seiner Wishlist entfernen möchte
@@ -70,7 +70,7 @@ Failed End Condition | Der User konnte sich nicht erfolgreich registrieren
 Primary Actors | User , Datenbank 
 Trigger | Der User braucht ein bestimmtes Buch und möchte sich auf der Plattform umsehen
 
-### Beschreibung
+**Beschreibung**
 1. Der User nutzt die Registrationsfunktion
 2. Der User füllt das Registrationsformular aus 
 3. Der User bestätigt seine Eingabe
