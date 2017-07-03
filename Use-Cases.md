@@ -37,7 +37,7 @@ Trigger | Der User braucht ein bestimmtes Buch
 5. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
 6. Der User klickt auf das gesuchte Angebot
 
-## Use-Case 3
+## Use-Case 3: 
 Der User kann eine Wishlist anlegen/bearbeiten/löschen
 
 ## Use-Case 4
