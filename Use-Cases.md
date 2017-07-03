@@ -1,4 +1,4 @@
-## Use-Case 1
+## Use-Case 1: **Buch einstellen**
 Der User kann ein Buch auf der Plattform einstellen. Dazu muss er mindestens den Buchtitel angeben, weitere Buchinformationen werden von der Google Books API bereitgestellt. Optional kann noch eine Artikelbeschreibung, der Zustand, und/oder der gewünschten Preis angegeben werden.
 
 
