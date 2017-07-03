@@ -37,8 +37,26 @@ Trigger | Der User braucht ein bestimmtes Buch
 5. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
 6. Der User klickt auf das gesuchte Angebot
 
-## Use-Case 3: 
-Der User kann eine Wishlist anlegen/bearbeiten/löschen
+## Use-Case 3: Wishlist
+Der User kann eine Wishlist anlegen und dort favorisierte Angebote von Büchern speichern, oder auch wieder entfernen.
+
+Case | Erläuterung 
+----------|---------
+Precondition| Der User muss sich Registriert haben 
+Success End Condition| Der User hat erfolgreich ein Buch zu seiner Wishlist hinzugefügt oder entfernt
+Failed End Condition | Der User konnte das Buch nicht zu seiner Wishlist hizufügen oder es entfernen
+Primary Actors | User 
+Trigger | Der User möchte ein bestimmtes Angebot für einen späteren Moment speichern
+
+### Beschreibung: Hinzufügen 
+1. Der User navigiert zu einer Artikelseite 
+2. Der User klickt auf das "Herz-Symbol" um den Artikel zu seiner Wishlist hinzuzufügen 
+
+### Beschreibung: Entfernen
+3. Der User füllt das erforderlichen Felder aus und bestätigt seine Eingabe 
+4. Der User schränkt seine Suche mit Hilfe von Filterfunktionen ein
+5. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
+6. Der User klickt auf das gesuchte Angebot
 
 ## Use-Case 4
 Eine Person kann sich registrieren.
