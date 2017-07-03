@@ -33,7 +33,7 @@ Trigger | Der User braucht ein bestimmtes Buch
 1. Der User wählt die Funktion "Büchersuche" 
 2. Die Seite zur Büchersuche mit Such-Eingabefeld öffnet sich  
 3. Der User füllt das erforderlichen Felder aus und bestätigt seine Eingabe 
-3 a. Der User schränkt seine Suche mit Hilfe von Filterfunktionen ein
+3.a) Der User schränkt seine Suche mit Hilfe von Filterfunktionen ein
 4. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
 5. Der User klickt auf das gesuchte Angebot
 
