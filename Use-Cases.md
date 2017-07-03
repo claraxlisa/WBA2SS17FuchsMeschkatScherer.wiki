@@ -60,4 +60,19 @@ Trigger | Der User möchte ein bestimmtes Angebot für einen späteren Moment sp
  
 
 # Use-Case 4: Registrieren
-Eine Person kann sich registrieren.
+Ein User kann sich auf der Plattform registrieren.
+
+Case | Erläuterung 
+----------|---------
+Precondition| es muss eine Datenbank existieren um Benutzer zu speichern
+Success End Condition| Der User hat sich erfolgreich registriert
+Failed End Condition | Der User konnte sich nicht erfolgreich registrieren
+Primary Actors | User , Datenbank 
+Trigger | Der User braucht ein bestimmtes Buch und möchte sich auf der Plattform umsehen
+
+### Beschreibung: Hinzufügen 
+1. Der User nutzt die Registrationsfunktion
+2. Der User füllt das Registrationsformular aus 
+3. Der User bestätigt seine Eingabe
+4. Das System speichert die Userdaten in der Datenbank
+5. Das System gibt dem User eine Registrationsbestätigung zurück
