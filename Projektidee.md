@@ -5,11 +5,11 @@ Dirk mistet währenddessen sein Zimmer aus und findet einige Bücher aus seinem 
 
 ## Lösungsansatz
 
-Dirk kann nun seine alten Fachbücher über die Applikation bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter Kontakt aufnehmen.
+Dirk kann nun seine alten Fachbücher über die Applikation bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter kontakt aufnehmen.
 
 ## Dienstnutzer
 
-Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen zu der Buchsuche angezeigt werden. Studenten können ebenso Einträge verfassen und auf Einträge von Anderen zugreifen.
+Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen zu der Buchsuche angezeigt werden.
 
 ## Dienstanbieter
 
@@ -27,7 +27,4 @@ Der Dienstanbieter verwaltet die Informationen über Nutzer.
 - der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
 - der User muss seine Kontaktdaten für Interessenten hinterlegen können
 
-## Topic Modellierung
-
-![Topic Modellierung](https://raw.githubusercontent.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/ed3c7203ea0119627c29d42567b7f1df117c5042/Aufgaben/Topic/wba2%20(4).png)
 
