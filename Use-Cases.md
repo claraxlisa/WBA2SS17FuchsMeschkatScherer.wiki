@@ -35,7 +35,7 @@ Trigger | Der User braucht ein bestimmtes Buch
 3. Der User füllt das erforderlichen Felder aus und bestätigt seine Eingabe 
 4. Der User schränkt seine Suche mit Hilfe von Filterfunktionen ein
 5. Die Seite mit den gefundenen Büchern wird in Listenform ausgegeben.
-6. Der User klickt auf das gesuchte Angebot
+6. Der User wählt das gesuchte Angebot
 
 ## Use-Case 3: Wishlist
 Der User kann eine Wishlist anlegen und dort favorisierte Angebote von Büchern speichern, oder auch wieder entfernen.
