@@ -39,3 +39,4 @@ Die Angebote werden in einer Datenbank gespeichert. Außerdem verwaltet der Dien
 * der User muss seine Kontaktdaten für Interessenten hinterlegen können
 
 # Use Cases
+[Use Cases](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Use-Cases)
