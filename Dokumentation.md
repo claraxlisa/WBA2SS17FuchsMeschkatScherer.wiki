@@ -82,7 +82,7 @@ als Orientierung genutzt.
 Um dem System eine Basis zu liefern, haben wir uns in der Realisierungsphase für eine Webseite entschieden. So können sämtliche Funktionen präsentiert und ausgeführt werden. Diese galt es zu erstellen und zu gestalten. Während der Umsetzung gab es einige Irrwege und Probleme, die zu bewältigen waren.
 Eine Schwierigkeit bestand darin, mit den neuen Prinzipen und Techniken umzugehen. Beispielsweise hatten wir zu Beginn große Probleme damit die Datenhaltung zu implementieren. Aufgrund dieser und weiterer Probleme befand sich das System in ständiger Weiterentwicklung. Wegen von unzureichenden Informationen benötigte diese Implementierung sehr viel Zeit, was zur Schmälerung der umgesetzten Funktionalitäten zu einem bestimmten Zeitpunkt führte.  
 
-#Fazit
+# Fazit
 
 Im Folgenden soll das Projekt kritisch reflektiert werden. Dabei ist zu sagen, dass das Projekt zum derzeitigen Zeitpunkt noch nicht abgeschlossen ist.
 Es werden nachträglich noch Funktionen implementiert und die Dokumentation weitergeführt sowie vervollständigt. Wie bereits oben unter dem Unterpunkt Vorgehensweise und Irrwege erwähnt, haben sich die Implementierung der Datenhaltung so wie die der Routen Auslagerung auf einen Webserver leicht verzögert. Dies war hauptsächlich auf die Unerfahrenheit der Teammitglieder und der verwirrenden Nummerierung der Screencasts zurückzuführen. 
