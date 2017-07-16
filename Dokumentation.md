@@ -74,7 +74,7 @@ Erstellung von Tabellen für die REST-Ressourcen und ihre HTTP-Methoden
 sowie deren Code-Umsetzung verwirklicht. Im Anschluss konnte schließlich 
 der Dienstnutzer realisiert werden.
 
-###_REST-Konformität_
+### _REST-Konformität_
 Da die REST-Prinzipien als Vorgabe für die Realisierung galten, wurden diese 
 als Orientierung genutzt.
 
