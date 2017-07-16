@@ -1,22 +1,27 @@
 ## **REST** Spezifikation 
 
+Primärressourcen unserer Anwendung sind `books` und `user` . Diese bilden gleichzeitig auch Listenressourcen, über `GET /books` oder `GET /users` wird die Repräsentation alle Bücher/User übermittelt. Mit einem `POST` (`POST /books`, `POST /users`) auf die Listenressource wird ein neuer Eintrag in der Liste der Primärressource angelegt.
+Soll eine Entität einer Primärressource verändert werden, z.B das die Artikelbeschreibung eines Buches geändert werden soll, geschieht dies über `PUT /book/:isbn` wobei der `isbn` Parameter der URI der `isbn` des Buches entspricht. 
+Das gleiche Prinzip trifft auch auf den `user` zu.  
+Mit einem `DELETE` auf eine spezielle Primärressource wird diese entfernt. Sie ist dann nicht mehr über ihre URI `books/:isbn` aufrufbar. 
+
 Ressource | Methode | Semantik | content-type(req) | content-type(res) 
 ----------|---------|----------|-------------------|-------------------
-/user|GET |Listet alle Benutzer auf|text/plain|application/json
-/user|POST|Anlegen eines neuen Benutzers|application/json| application/json
-/book|GET |Listet alle Bücher auf|text/plain|application/json
-/book|POST|Anlegen eines neuen Buchs|application/json| application/json                     
-/user/{id}|GET|Zurückgeben von Information über Benutzer|application/json|application/json              
-/user/{id}|PUT|Aktualisiere Benutzer|application/json|application/json
-/user/{id}|DELETE|Löscht einen  bestimmten Benutzer|application/json|application/json
+/users|GET |Listet alle Benutzer auf|text/plain|application/json
+/users|POST|Anlegen eines neuen Benutzers|application/json| application/json
+/books|GET |Listet alle Bücher auf|text/plain|application/json
+/books|POST|Anlegen eines neuen Buchs|application/json| application/json                     
+/users/{id}|GET|Zurückgeben von Information über Benutzer|application/json|application/json              
+/users/{id}|PUT|Aktualisiere Benutzer|application/json|application/json
+/users/{id}|DELETE|Löscht einen  bestimmten Benutzer|application/json|application/json
 /user/{id}/book|GET|Listet alle Bücher auf|application/json|application/json  
 /user/{id}/book|POST|Anlegen eines neuen Buches|application/json|application/json
 /user/{id}/book/{id}|GET|Bestimmten Buches abrufen|application/json|application/json
 /user/{id}/book/{id}|PUT|Buch aktualisieren|application/json|application/json             
 /user/{id}/book/{id}|DELETE| Löschen einen bestimmtes Buch|application/json|application/json
-/user/Wishlist/book|POST|Buch auf Wishlist setzen|application/json|application/json
-/user/Wishlist/|GET|Wishlist Abrufen|application/json|application/json
-/user/Wishlist/book/{id}|DELETE| Bestimmtes Buch von der Wishlist nehmen|application/json|application/json
+/user/{id}/Wishlist/book|POST|Buch auf Wishlist setzen|application/json|application/json
+/user/{id}Wishlist/|GET|Wishlist Abrufen|application/json|application/json
+/user/{id}Wishlist/book/{id}|DELETE| Bestimmtes Buch von der Wishlist nehmen|application/json|application/json
 /category|GET|Kategorien Abrufen |application/json|application/json               
 
 
