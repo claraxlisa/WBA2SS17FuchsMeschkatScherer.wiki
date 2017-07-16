@@ -22,5 +22,6 @@ Der Dienstnutzer....
  - stellt Leseproben zur Verfügung
 
 ### Beschreibung der Anwendungslogik
+
 Die Logik des Dienstnutzers besteht im Wesentlichen darin, als Vermittler zwischen Dienstgeber und dem Browser zu fungieren. Dabei werden anwendungsrelevante Daten vom Server verarbeitet, wie z.B. wenn ein POST - Befehl auf eine Ressource gesendet und daraufhin an den Dienstgeber weitergeleitet wird. Ursprünglich wurde überlegt verschiedene Funktionalitäten in die Anwendungslogik zu implementieren. Diese Idee wurde jedoch schließlich verworfen, da der damit zusammenhängende Aufwand zu groß geworden wäre.
  
