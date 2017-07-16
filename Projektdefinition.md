@@ -1,30 +1,31 @@
 # Szenario
 
-Hans-Peter braucht für seinen Betriebssystemkurs ein Fachbuch, welches ihm im Laden zu teuer ist. 
-Dirk mistet währenddessen sein Zimmer aus und findet einige Bücher aus seinem Studium, die in seiner Wohnung zu viel Platz wegnehmen. Dieser hat aber keine Lust diese zu Verschicken sondern möchte sie gerne lokal an der Hochschule loswerden, da er sich dort täglich aufhält.
+Hans-Peter braucht für seinen Betriebssystemkurs ein Fachbuch, welches ihm im Laden zu teuer ist. Währenddessen mistet Dirk sein Zimmer aus und findet einige Bücher aus seinem Studium, die in seiner Wohnung zu viel Platz wegnehmen. Dirk hat allerdings keine Lust seine Bücher zu verschicken, sondern möchte sie gerne lokal an der Hochschule loswerden, da er sich dort täglich aufhält.
 
 ## Lösungsansatz
 
-Dirk kann nun seine alten Fachbücher über die Applikation bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher momentan angeboten werden und mit dem Anbieter kontakt aufnehmen.
+Dirk kann nun seine alten Fachbücher über UNIBuch bei seiner Hochschule einstellen, und andere Studierende können sehen welche Bücher dort momentan angeboten werden und mit dem Anbieter Kontakt aufnehmen.
+
+## **Projektdefinition**
+
+Die Anwendung  „UNIBuch“ ermöglicht es Studenten lokal an ihrem jeweiligen Campus ihre gebrauchten Fachbücher an andere Studenten zu verkaufen. Der Benutzer muss sich mit seiner E-Mail Adresse auf der UNIBuch Seite registrieren um Angebote einzustellen. Er kann über die Suchfunktion nach bestimmten Büchern suchen oder seiner Wunschliste hinzufügen. Auf der Startseite befindet sich außerdem eine Auswahl der beliebtesten Bücher. Wenn der Benutzer ein passendes Angebot gefunden hat kann er per Email Kontakt mit den Verkäufer aufnehmen um genauere Details des Verkaufs zu klären. 
 
 ## Dienstnutzer
 
-Die Website soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, sodass nur relevante Informationen zu der Buchsuche angezeigt werden.
+Die Anwendung soll Angaben wie Fakultät, Buchname, Semester, Modulnamen speichern, verwalten und filtern können, so dass nur relevante Informationen zu der Buchsuche angezeigt werden. Des Weiteren sollen Informationen wie die Buchbeschreibung, Cover und ISBN von der Google Books API zur Verfügung gestellt werden. 
 
 ## Dienstanbieter
 
-Beiträge werden in einer Datenbank gespeichert.   
-
-Der Dienstanbieter verwaltet die Informationen über Nutzer.
+Die Angebote werden in einer Datenbank gespeichert. Außerdem verwaltet der Dienstanbieter die Informationen der Nutzer.
 
 ## Anforderungen
 
-- der User muss Artikel anlegen können
-- der User muss seine Artikel verwalten können
-- der User muss bestimmte Artikel aufrufen können
-- der User muss seine Suchergebnisse filtern können
-- der User muss Artikel mit einer Volltext-Suche finden können
-- der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
-- der User muss seine Kontaktdaten für Interessenten hinterlegen können
+* der User muss Artikel anlegen können
+* der User muss seine Artikel verwalten können
+* der User muss bestimmte Artikel aufrufen können
+* der User muss seine Suchergebnisse filtern können
+* der User muss Artikel mit einer Volltext-Suche finden können
+* der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
+* der User muss seine Kontaktdaten für Interessenten hinterlegen können
 
 
