@@ -22,9 +22,9 @@ Ressource | Methode | Semantik | content-type(req) | content-type(res)
 
 ## HTTP Status Codes 
 
-Dies Codes könnten von uns Verwendet werden
+Diese Codes könnten von uns Verwendet werden
 
-Code | Nachricht | Bedutung
+Code | Nachricht | Bedeutung
 -----|-----|-----
 |200 | ok | Die Anfrage wurde erfolgreich bearbeitet und das Ergebnis der Anfrage wird in der Antwort übertragen
 |204 | no Content | Die Anfrage wurde erfolgreich durchgeführt, die Antwort enthält jedoch bewusst keine Daten
