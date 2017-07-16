@@ -1,6 +1,9 @@
 
 ### Dienstgeber
-Der Dienstgeber ist verantwortlich für die gesamte Datenlogik
+Der Dienstgeber ist verantwortlich für die gesamte Datenlogik. Die Daten werden sowohl in-Memory, also im Arbeitsspeicher, als auch in einer seperaten `JSON` Datei abgespeichert und zur Verfügung gestellt.
+Zentrale Gegenstände in unserem System sind der `user` und die `books` . Diese bilden die **Primärressourcen** unserer Anwendung. Beide sind auch als **Listenressourcen** verfügbar, sodass die Liste aller `user` und `books` repräsentiert werden kann.   Ein User verfügt gegebenfalls über eine `wishlist`. Diese wird als **Subressource** dem Nutzer zugeordnet. Mehr dazu in unserer [REST-Modellierung](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/REST-Spezifikation) .
+
+
 
 ### Dienstnutzer
 
