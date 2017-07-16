@@ -37,3 +37,8 @@ Die Angebote werden in einer Datenbank gespeichert. Außerdem verwaltet der Dien
 * der User muss Artikel mit einer Volltext-Suche finden können
 * der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
 * der User muss seine Kontaktdaten für Interessenten hinterlegen können
+
+# Use Cases
+
+##Use Case 1: Buch einstellen
+Der User kann ein Buch auf der Plattform einstellen. Dazu muss er mindestens den Buchtitel angeben, weitere Buchinformationen werden von der Google Books API bereitgestellt. Optional kann noch eine Artikelbeschreibung, der Zustand, und/oder der gewünschten Preis angegeben werden.
