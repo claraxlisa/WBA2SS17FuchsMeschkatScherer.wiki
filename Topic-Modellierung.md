@@ -1,8 +1,19 @@
-# Tabelle
+Die Publish/Subscribe Kommunikation wird über [faye](https://faye.jcoglan.com/) realisiert.
 
-Topic | Beschreibung
-----------|---------
-Artikelstatus|Der Status des Artikels; Ob dieser Artikel verfügbar ist oder bereits verkauft.
-Wishlist | Artikel die Favorisiert wurden, werden ab sofort auf der Wishlist gespeichert und können dort eingesehen werden
-Vorschläge | Die beliebtesten Angebote die durch einen Counter generiert werden.
-Neuerscheinungen | Die neuesten Angebote werden automatisch aktualisiert und in der jeweiligen Kategorie oder unter Vorschlägen angezeigt.
+## User
+
+* Publish
+    * `/users/{id}` Publiziert wenn ein User gelöscht oder geändert wird
+    * `/users/{id}/wishlist` Publiziert Änderungen an der Wishlist
+
+* Subscribe
+    * `/books` Abonniert wenn ein neues Buch eingestellt wurde
+    * `/books/:isbn` Abonniert wenn ein Buch mit gewünschter ISBN eingestellt wurde
+
+## Books
+
+* Publish
+    * `/books` Publiziert wenn ein neues Buch eingestellt wird
+    * `/books/:isbn` Publiziert wenn 
+* Subscribe
+    * `/users/{id}/wishlist` Abonniert Änderungen an der Wishlist eines Users
