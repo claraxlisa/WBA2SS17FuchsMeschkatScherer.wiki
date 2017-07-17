@@ -2,6 +2,7 @@
 ## Ein Projekt im Rahmen der Veranstaltung Webbasierte Anwendungen 2 - Verteilte Systeme
 
 Gruppe 02: Fabian Fuchs, Clara Meschkat, Eugen Scherer
+
 Betreuer: Prof. Dr. Kristian Fischer, Sheree Saßmannshausen, Sascha Lemke
 
 ### Aufgabenstellung und Ziel:
