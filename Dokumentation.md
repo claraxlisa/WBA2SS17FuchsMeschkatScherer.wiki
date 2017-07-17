@@ -92,7 +92,7 @@ In den Semesterferien werden wir noch weiter am Projekt arbeiten und dieses erwe
 * Die Buttons (recommend/delete) auf der Seite werden lauffähig sein
 * Die Anwendungslogik weiterentwickeln:
     * Bücher sollen entweder bewertbar sein, und der Dienstnutzer errechtnet die durchschnittlichen Buchbewertungen, oder
-    * Bücher erhalten einen recommendedCounter und das System sortiert, welche Bücher am häufigsten Empfohlen wurde
+    * Bücher erhalten einen 'recommendedCounter' und das System sortiert, welche Bücher am häufigsten Empfohlen wurden
 
 ## Arbeitsmatrix
 
