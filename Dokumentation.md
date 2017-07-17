@@ -95,7 +95,8 @@ In den Semesterferien werden wir noch weiter am Projekt arbeiten und dieses erwe
 * Eine Wishlist wird erstellt und der Benutzer bekommt eine Meldung, sobald ein von Ihm gewünschtes Buch wieder verfügbar ist
 * Die Buttons auf der Seite werden alle lauffähig gemacht
 
-### _Arbeitsmatrix_
+## Arbeitsmatrix
+
 Aufgabe | Fabian Fuchs | Clara Meschkat | Eugen Scherer
 ----------|--------- | ------- | ----------
 Projektidee |33,33%|33,33%|33.33%
