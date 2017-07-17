@@ -94,7 +94,7 @@ In den Semesterferien werden wir noch weiter am Projekt arbeiten und dieses erwe
 * Die Detailseite für die Einzelnen Bücher ist bisher nur in JSON verfügbar, soll aber noch realisiert werden. Auf der Detailseite des Buches findet man dann die Informationen zum Buch, sowie die Informationen vom Verkäufer (Buch Zustand, Preis etc..)
 * Auf der Buchseite wird Angezeigt, ob dieses gerade Verfügbar oder bereits Verkauft ist. (Online/Offline)
 * Eine Wishlist wird erstellt und der Benutzer bekommt eine Meldung, sobald ein von Ihm gewünschtes Buch wieder verfügbar ist
-* Die Buttons (recomend/delete) auf der Seite werden lauffähig sein
+* Die Buttons (recommend/delete) auf der Seite werden lauffähig sein
 
 ## Arbeitsmatrix
 
