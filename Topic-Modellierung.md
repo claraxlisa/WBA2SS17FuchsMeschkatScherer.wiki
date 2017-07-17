@@ -14,6 +14,6 @@ Die Publish/Subscribe Kommunikation wird über [faye](https://faye.jcoglan.com/)
 
 * Publish
     * `/books` Publiziert wenn ein neues Buch eingestellt wird
-    * `/books/:isbn` Publiziert wenn 
+    * `/books/:isbn` Publiziert wenn bestimmtes Buch eingestellt wurde
 * Subscribe
     * `/users/{id}/wishlist` Abonniert Änderungen an der Wishlist eines Users
