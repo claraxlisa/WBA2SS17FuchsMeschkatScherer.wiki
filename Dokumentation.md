@@ -86,7 +86,7 @@ Eine Schwierigkeit bestand darin, mit den neuen Prinzipen und Techniken umzugehe
 # Fazit
 
 Im Folgenden soll das Projekt kritisch reflektiert werden. Dabei ist zu sagen, dass das Projekt zum derzeitigen Zeitpunkt noch nicht abgeschlossen ist.
-Es werden nachträglich noch Funktionen implementiert und die Dokumentation weitergeführt sowie vervollständigt. Wie bereits oben unter dem Unterpunkt Vorgehensweise und Irrwege erwähnt, haben sich die Implementierung der Datenhaltung so wie die der Routen Auslagerung auf einen Webserver leicht verzögert. Dies war hauptsächlich auf die Unerfahrenheit der Teammitglieder und der verwirrenden Nummerierung der Screencasts zurückzuführen. 
+Es werden nachträglich noch Funktionen implementiert und die Dokumentation weitergeführt sowie vervollständigt. Wie bereits oben unter dem Unterpunkt _Vorgehensweise und Irrwege_ erwähnt, haben sich die Implementierung der Datenhaltung so wie die der Routen Auslagerung auf einen Webserver leicht verzögert. Dies war hauptsächlich auf die Unerfahrenheit der Teammitglieder und der verwirrenden Nummerierung der Screencasts zurückzuführen. 
 Obwohl zu Beginn des Projekts geplant war eine Vorschläge-Option basierend auf den Artikeln auf der Wishlist zu implementieren, hat sich diese jedoch als zu Zeitaufwändig erwiesen und wurde deshalb verworfen.Deshalb wurde diese durch eine Vorschläge-Option basierend auf einem Counter ersetzt, welcher dem User die beliebtesten Artikel aufzeigt.
 
 In den Semesterferien werden wir noch weiter am Projekt arbeiten und dieses erweitern und verfeinern. Folgende Implementierungen sind noch für die Ferienzeit geplant:
