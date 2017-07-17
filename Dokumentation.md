@@ -39,15 +39,11 @@ Die Angebote werden in einer Datenbank gespeichert. Außerdem verwaltet der Dien
 * der User muss Artikel mit Hilfe von vordefinierten Kategorien finden können
 * der User muss seine Kontaktdaten für Interessenten hinterlegen können
 
-# [Use Cases](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Use-Cases)
-# Proof of Concept
-[zum Proof of Concept](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Proof-of-Concept)
-# REST Spezifikation
-[zu den REST Spezifikationen](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/REST-Spezifikation)
-# Topic Modellierung
-[zu der Topic Modellierung](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Topic-Modellierung)
-# Dienstgeber und Dienstnutzer
-[zu der SRP Analyse](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/SRP-Analyse)
+## [Use Cases](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Use-Cases)
+## [Proof of Concept](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Proof-of-Concept)
+## [REST Spezifikationen](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/REST-Spezifikation)
+## [Topic Modellierung](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/Topic-Modellierung)
+## [Dienstgeber und Dienstnutzer](https://github.com/claraxlisa/WBA2SS17FuchsMeschkatScherer/wiki/SRP-Analyse)
 
 ## Vorgehensweise und Irrwege
 
