@@ -89,12 +89,13 @@ Es werden nachträglich noch Funktionen implementiert und die Dokumentation weit
 Obwohl zu Beginn des Projekts geplant war eine Vorschläge-Option basierend auf den Artikeln auf der Wishlist zu implementieren, hat sich diese jedoch als zu Zeitaufwändig erwiesen und wurde deshalb verworfen.Deshalb wurde diese durch eine Vorschläge-Option basierend auf einem Counter ersetzt, welcher dem User die beliebtesten Artikel aufzeigt.
 
 In den Semesterferien werden wir noch weiter am Projekt arbeiten und dieses erweitern und verfeinern. Folgendes ist noch in den Ferien geplant:
-*Die Detailseite für die Einzelnen Bücher ist bisher nur in JSON verfügbar, soll aber noch realisiert werden. Auf der Detailseite des Buches findet man dann die Informationen zum Buch, sowie die Informationen vom Verkäufer (Buch Zustand, Preis etc..)
-*Bei den Büchern wird Angezeigt, ob diese gerade Verfügbar sind
-*Eine Wishlist wird erstellt und der Benutzer bekommt eine Meldung, sobald ein von Ihm gewünschtes Buch wieder verfügbar ist
-*Die Buttons auf der Seite werden alle lauffähig gemacht
 
-###_Arbeitsmatrix_
+* Die Detailseite für die Einzelnen Bücher ist bisher nur in JSON verfügbar, soll aber noch realisiert werden. Auf der Detailseite des Buches findet man dann die Informationen zum Buch, sowie die Informationen vom Verkäufer (Buch Zustand, Preis etc..)
+* Bei den Büchern wird Angezeigt, ob diese gerade Verfügbar sind
+* Eine Wishlist wird erstellt und der Benutzer bekommt eine Meldung, sobald ein von Ihm gewünschtes Buch wieder verfügbar ist
+* Die Buttons auf der Seite werden alle lauffähig gemacht
+
+### _Arbeitsmatrix_
 Aufgabe | Fabian Fuchs | Clara Meschkat | Eugen Scherer
 ----------|--------- | ------- | ----------
 Projektidee |33,33%|33,33%|33.33%
